@@ -6,6 +6,24 @@
 
 > 项目定位是个人学习工具。请只处理你有权保存和使用的内容；不要提交 API Key、Cookie、代理地址或其他个人信息。
 
+## 截图
+
+### 电脑端 · 曲库与单集详情
+
+| 曲库（专辑卡片墙） | 单集页（AI 总结 + 逐句字幕） |
+| --- | --- |
+| ![电脑端曲库](docs/screenshots/pc-library.png) | ![电脑端单集页](docs/screenshots/pc-episode.png) |
+
+### 手表端 · 华为 Watch 3 实机 / 模拟器
+
+| 首页（专辑卡片） | 播放页（逐句英中字幕） |
+| --- | --- |
+| ![手表首页](docs/screenshots/watch-home.png) | ![手表播放页](docs/screenshots/watch-player.png) |
+
+| 字幕表 | AI 总结页 |
+| --- | --- |
+| ![手表字幕表](docs/screenshots/watch-transcript.png) | ![手表 AI 总结页](docs/screenshots/watch-summary.png) |
+
 ## 功能
 
 ### 电脑端（Windows，PySide6）
@@ -35,6 +53,8 @@
 ├─ install_env.ps1           # 创建 .venv、安装依赖、生成 config.json
 ├─ assets/
 │  └─ earread-watch-icon.svg # 品牌图标源文件
+├─ docs/
+│  └─ screenshots/           # 电脑端与手表端截图
 ├─ pc-tools/
 │  ├─ earread_core.py        # 核心流水线：下载/听写/翻译/总结/打包/adb 推送
 │  ├─ earread_gui.py         # PySide6 桌面窗口
