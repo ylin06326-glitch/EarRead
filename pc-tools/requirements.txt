@@ -1,0 +1,9 @@
+PySide6
+faster-whisper
+transformers
+sentencepiece
+sacremoses
+torch
+numpy
+websocket-client
+yt-dlp

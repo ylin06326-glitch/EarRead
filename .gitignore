@@ -1,0 +1,44 @@
+# ===== Python runtime / cache =====
+pc-tools/.venv/
+pc-tools/.cache/
+**/__pycache__/
+*.pyc
+*.pyo
+
+# ===== Local secrets — never commit =====
+pc-tools/config.json
+pc-tools/yt_cookies.txt
+pc-tools/yt_cookies_auto.txt
+pc-tools/yt_chrome_profile/
+*.pem
+*.key
+*.keystore
+*.jks
+
+# ===== Runtime state =====
+pc-tools/pushed.json
+pc-tools/pending_deletes.json
+pc-tools/library.json
+
+# ===== Local media / data / screenshots / logs =====
+downloads/
+episodes/
+samples/
+.shots/
+*.log
+.emulator.log
+.emulator.err.log
+
+# ===== Android build outputs / local SDK path =====
+watch-app/.gradle/
+watch-app/build/
+watch-app/app/build/
+watch-app/local.properties
+*.apk
+*.apk.tmp
+*.aab
+
+# ===== OS junk =====
+Thumbs.db
+Desktop.ini
+.DS_Store

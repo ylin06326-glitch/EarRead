@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 108" width="1024" height="1024">
+  <!-- 和手表端 ic_launcher 完全相同的图案：深藏青底 + 青色耳机 + 白色声波条 -->
+  <defs>
+    <clipPath id="roundTile"><rect x="0" y="0" width="108" height="108" rx="24" ry="24"/></clipPath>
+  </defs>
+  <g clip-path="url(#roundTile)">
+    <rect x="0" y="0" width="108" height="108" fill="#0B1520"/>
+    <g transform="translate(54 54) scale(1.2) translate(-56.5 -49.5)">
+      <!-- 耳机头梁 -->
+      <path d="M32,56 v-6 a22,22 0 0 1 44,0 v6" fill="none" stroke="#5EE1FF" stroke-width="6" stroke-linecap="round"/>
+      <!-- 左耳罩 -->
+      <path d="M26,55 h9 a5,5 0 0 1 5,5 v9 a5,5 0 0 1 -5,5 h-5 a5,5 0 0 1 -5,-5 v-9 a5,5 0 0 1 1,-5 z" fill="#5EE1FF"/>
+      <!-- 右耳罩 -->
+      <path d="M73,55 h9 a5,5 0 0 1 1,5 v9 a5,5 0 0 1 -5,5 h-5 a5,5 0 0 1 -5,-5 v-9 a5,5 0 0 1 5,-5 z" fill="#5EE1FF"/>
+      <!-- 中间声波条 -->
+      <path d="M47,58 h3 v12 h-3 z" fill="#FFFFFF"/>
+      <path d="M52.5,53 h3 v22 h-3 z" fill="#FFFFFF"/>
+      <path d="M58,60 h3 v8 h-3 z" fill="#FFFFFF"/>
+    </g>
+  </g>
+</svg>

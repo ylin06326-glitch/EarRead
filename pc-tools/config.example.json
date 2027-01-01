@@ -1,0 +1,25 @@
+{
+  "translator": "api",
+  "api": {
+    "provider": "qwen",
+    "base_url": "https://dashscope.aliyuncs.com/compatible-mode/v1",
+    "model": "qwen3.8-flash",
+    "api_key": "sk-REPLACE_WITH_YOUR_API_KEY",
+    "timeout": 180,
+    "translate_model": "qwen-flash",
+    "single_call_budget": 6000,
+    "workers": 4
+  },
+  "whisper_model": "base.en",
+  "asr_engine": "cloud",
+  "cloud_asr_model": "qwen-audio-3.1-asr-flash",
+  "offline_mt_model": "Helsinki-NLP/opus-mt-en-zh",
+  "bitrate": "40k",
+  "serial": "",
+  "watch_addr": "",
+  "proxy": "",
+  "cookies_browser": "",
+  "cookies_file": "",
+  "yt_threads": 16,
+  "auto_clipboard": false
+}

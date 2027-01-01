@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">耳读</string>
+    <string name="notif_channel">播放控制</string>
+    <string name="notif_channel_desc">显示正在播放的播客单集</string>
+</resources>
